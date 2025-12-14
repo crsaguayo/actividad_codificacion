@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Curso para crear PDF accesibles a lectores de pantalla. a11y Revolution</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Curso práctico de 4 horas para crear PDF accesibles a lectores de pantalla desde Word.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#contenido-principal" class="logo">
+        <img src="imagen/Logo%20a11yRevolution.svg" alt="Ir a la home de a11y Revolution" class="logo-img">
+      </a>
+
+      <nav class="site-nav" aria-label="Navegación principal del sitio">
+        <ul class="site-nav-list">
+          <li><a href="quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="que-hacemos.html">Qué hacemos</a></li>
+          <li><a href="accesibilidad.html">Accesibilidad</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Menú lateral sticky de navegación interna -->
+  <button
+    class="page-nav-toggle"
+    type="button"
+    aria-expanded="false"
+    aria-controls="page-nav-menu"
+    aria-label="Abrir menú de navegación"
+  >
+    <span class="hamburger-icon" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+    </span>
+  </button>
+  <nav class="page-nav" id="page-nav-menu" aria-labelledby="page-nav-heading">
+    <ul class="page-nav-list">
+      <li class="page-nav-item">
+        <a class="page-nav-link" href="#programa">Programa del curso</a>
+        <span class="page-nav-blackline" aria-hidden="true"></span>
+      </li>
+
+      <li class="page-nav-item">
+        <a class="page-nav-link" href="#cuando-como">Cuándo y cómo se da</a>
+        <span class="page-nav-blackline" aria-hidden="true"></span>
+      </li>
+
+      <li class="page-nav-item">
+        <a class="page-nav-link" href="#quien-imparte">Quién imparte el curso</a>
+        <span class="page-nav-blackline" aria-hidden="true"></span>
+      </li>
+
+      <li class="page-nav-item">
+        <a class="page-nav-link" href="#precio">Precio, ayudas y becas</a>
+        <span class="page-nav-blackline" aria-hidden="true"></span>
+      </li>
+
+      <li class="page-nav-item">
+        <a class="page-nav-link" href="#formulario">Me quiero apuntar</a>
+        <span class="page-nav-blackline" aria-hidden="true"></span>
+      </li>
+
+      <li class="page-nav-item">
+        <a class="page-nav-link" href="#testimonios">Testimonios</a>
+        <span class="page-nav-blackline" aria-hidden="true"></span>
+      </li>
+
+      <li class="page-nav-item">
+        <a class="page-nav-link" href="#preguntas">Preguntas frecuentes</a>
+        <span class="page-nav-blackline" aria-hidden="true"></span>
+      </li>
+
+      <li class="page-nav-item">
+        <a class="page-nav-link" href="#formulario">Formulario para pedir info</a>
+        <span class="page-nav-blackline" aria-hidden="true"></span>
+      </li>
+
+      <li class="page-nav-item">
+        <a class="page-nav-link" href="#proyecto-a11y">Proyecto a11y Revolution</a>
+        <span class="page-nav-blackline" aria-hidden="true"></span>
+      </li>
+    </ul>
+  </nav>
+
+  <main id="contenido-principal" class="site-main" tabindex="-1" aria-label="Principal">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-kicker">Curso práctico de 4 horas</p>
+          <h1 id="hero-title" class="hero-title">
+            Crea PDF accesibles<br>
+            a lectores de pantalla
+          </h1>
+          <h2 id="page-nav-heading" class="visually-hidden">Información general del curso</h2>
+          <p class="hero-lead">
+            Aprende pautas sencillas para generar documentación accesible desde Word
+            y otros procesadores de texto. Mejora la experiencia de lectura de
+            muchas más personas.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#formulario">
+              Quiero apuntarme
+            </a>
+            <a class="button button-secondary" href="#programa">
+              Ver programa del curso
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-figure">
+          <div class="hero-images">
+            <img src="imagen/Picto%20PDF%20accesible.svg" alt="Pictograma de PDF accesible: un documento con líneas dentro, un cartel de PDF y el dibujo de un micrófono." class="hero-image hero-image-pdf">
+            <img src="imagen/Logo%20mano%20a11yRevolucion.svg" alt="Logotipo de a11y Revolution, un puño levantado con unas flechas que giran." class="hero-image hero-image-logo">
+          </div>
+        </div>
+        <div class="hero-cards">
+          <div class="hero-card">
+            <p class="hero-card-title">PDF accesibles</p>
+            <p class="hero-card-text">
+              Estructura, orden de lectura, texto alternativo e interacción
+              pensados desde el inicio.
+            </p>
+          </div>
+          <div class="hero-card">
+            <p class="hero-card-title">100% online</p>
+            <p class="hero-card-text">Con ejemplos reales de documentos</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Línea amarilla -->
+    <hr class="section-highlight-main" aria-hidden="true">
+
+    <!-- INTRO / BENEFICIOS -->
+    <section class="section">
+      <div class="container">
+        <h2 id="section-intro-title" class="section-title">
+          ¿Qué vas a aprender?
+        </h2>
+        <p class="section-intro">
+          Te mostraremos cómo aplicar las pautas de accesibilidad de forma
+          práctica para que tus PDF sean legibles con lectores de pantalla,
+          cumpliendo los requisitos de accesibilidad digital.
+        </p>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <h3 class="feature-title">PDF accesibles desde Word</h3>
+            <p class="feature-text">
+              Cómo estructurar estilos, encabezados y listas para que el lector
+              de pantalla interprete bien el contenido.
+            </p>
+          </article>
+          <article class="feature-card">
+            <h3 class="feature-title">Alternativas accesibles</h3>
+            <p class="feature-text">
+              Cómo crear versiones accesibles apoyadas en enlaces o códigos QR
+              cuando el PDF no es viable.
+            </p>
+          </article>
+          <article class="feature-card">
+            <h3 class="feature-title">Marketing inclusivo</h3>
+            <p class="feature-text">
+              Cómo integrar documentos accesibles en campañas, webs y redes
+              sociales sin complicar tus procesos.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Línea amarilla -->
+    <hr class="section-highlight-main" aria-hidden="true">
+
+    <!-- PROGRAMA (ACORDEÓN) -->
+    <section id="programa" class="section section-alt">
+      <div class="container">
+        <h2 id="programa-title" class="section-title">Programa del curso</h2>
+        <p class="section-intro">
+          El contenido se organiza en cuatro bloques. Cada uno combina explicación
+          breve con demostraciones y ejercicios paso a paso.
+        </p>
+
+        <div class="accordion" data-accordion>
+          <!-- Item 1 -->
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                type="button"
+                class="accordion-trigger"
+                id="ac-trigger-1"
+                aria-expanded="true"
+                aria-controls="ac-panel-1"
+              >
+                1. Introducción a PDF accesibles y lectores de pantalla
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div
+              id="ac-panel-1"
+              class="accordion-panel"
+            >
+              <ul class="accordion-list">
+                <li>Qué es un PDF accesible y por qué importa.</li>
+                <li>Lectores de pantalla: cómo “ven” tus documentos.</li>
+                <li>
+                  Repaso rápido de requisitos legales y normativos aplicables.
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                type="button"
+                class="accordion-trigger"
+                id="ac-trigger-2"
+                aria-expanded="false"
+                aria-controls="ac-panel-2"
+              >
+                2. Preparar documentos accesibles desde Word
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div
+              id="ac-panel-2"
+              class="accordion-panel"
+              hidden
+            >
+              <ul class="accordion-list">
+                <li>Uso correcto de estilos de título, listas y párrafos.</li>
+                <li>Texto alternativo en imágenes y elementos gráficos.</li>
+                <li>Tablas accesibles: encabezados y lectura coherente.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                type="button"
+                class="accordion-trigger"
+                id="ac-trigger-3"
+                aria-expanded="false"
+                aria-controls="ac-panel-3"
+              >
+                3. Exportación a PDF y revisión de accesibilidad
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div
+              id="ac-panel-3"
+              class="accordion-panel"
+              hidden
+            >
+              <ul class="accordion-list">
+                <li>Opciones de exportación a PDF accesible.</li>
+                <li>Revisión del orden de lectura y marcadores.</li>
+                <li>Comprobación con herramientas de validación.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                type="button"
+                class="accordion-trigger"
+                id="ac-trigger-4"
+                aria-expanded="false"
+                aria-controls="ac-panel-4"
+              >
+                4. Casos prácticos y flujo de trabajo
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div
+              id="ac-panel-4"
+              class="accordion-panel"
+              hidden
+            >
+              <ul class="accordion-list">
+                <li>Ejercicios con documentos reales.</li>
+                <li>
+                  Cómo adaptar tus procesos para generar PDF accesibles desde el
+                  principio.
+                </li>
+                <li>
+                  Preguntas frecuentes y recomendaciones para seguir mejorando.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Línea amarilla -->
+    <hr class="section-highlight-main" aria-hidden="true">
+
+    <!-- CUÁNDO Y CÓMO -->
+    <section id="cuando-como" class="section">
+      <div class="container">
+        <h2 id="cuando-como-title" class="section-title">Cuándo y cómo se da el curso</h2>
+        <div class="info-grid">
+          <article class="info-card">
+            <h3 class="info-title">Formato</h3>
+            <p class="info-text">
+              Sesión en directo por videoconferencia, con ejemplos compartidos y
+              posibilidad de preguntar en todo momento.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3 class="info-title">Duración</h3>
+            <p class="info-text">
+              4 horas en una única sesión, con pausas breves y un bloque final
+              dedicado a dudas y casos propios.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3 class="info-title">Materiales</h3>
+            <p class="info-text">
+              Guía resumida, checklist de accesibilidad y plantillas para que
+              puedas aplicar lo aprendido desde el día siguiente.
+            </p>
+          </article>
+        </div>
+
+        <h3 class="section-title section-title-spaced">Próximas ediciones</h3>
+        <table class="dcf-table dcf-table-responsive dcf-table-bordered dcf-table-striped dcf-w-100%">
+<caption class="visually-hidden">Próximas ediciones: fechas, horarios y modalidad básica o avanzada</caption>
+	<thead>
+		<tr>
+			<th scope="col">Día</th>
+			<th scope="col">Horario</th>
+			<th scope="col">Modalidad</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td data-label="Día">2 de diciembre de 2025</td>
+			<td data-label="Horario">De 10 de la mañana a 2 del mediodía</td>
+			<td data-label="Modalidad">Básica</td>
+		</tr>
+		<tr>
+			<td data-label="Día">9 de diciembre de 2025</td>
+			<td data-label="Horario">De 4 a 8 de la tarde</td>
+			<td data-label="Modalidad">Avanzada (es preferible haber cursado la modalidad Básica anteriormente)</td>
+		</tr>
+		<tr>
+			<td data-label="Día">16 de diciembre de 2025</td>
+			<td data-label="Horario">de 10 de la mañana a 2 del mediodía</td>
+			<td data-label="Modalidad">Avanzada (es preferible haber cursado la modalidad Básica anteriormente)</td>
+		</tr>
+		<tr>
+			<td data-label="Día">23 de diciembre de 2025</td>
+			<td data-label="Horario">De 4 a 8 de la tarde</td>
+			<td data-label="Modalidad">Básica</td>
+		</tr>
+	</tbody>
+</table>
+      </div>
+    </section>
+
+    <!-- Línea amarilla -->
+    <hr class="section-highlight-main" aria-hidden="true">
+
+    <!-- QUIÉN IMPARTE -->
+    <section id="quien-imparte" class="section section-alt">
+      <div class="container">
+        <h2 id="quien-imparte-title" class="section-title">
+          Quién imparte la formación
+        </h2>
+        <div class="instructors-grid">
+          <article class="instructor-card">
+            <h3 class="instructor-name">Pepe</h3>
+            <p class="instructor-role">Especialista en accesibilidad digital</p>
+            <p class="instructor-bio">
+              Más de 10 años ayudando a equipos a mejorar la accesibilidad de
+              sus webs y documentos. Experiencia directa con personas usuarias
+              de lectores de pantalla.
+            </p>
+          </article>
+          <article class="instructor-card">
+            <h3 class="instructor-name">Lola</h3>
+            <p class="instructor-role">Diseño de contenidos accesibles</p>
+            <p class="instructor-bio">
+              Acompaña a organizaciones en la creación de contenidos claros,
+              inclusivos y adaptados a distintas necesidades de lectura.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Línea amarilla -->
+    <hr class="section-highlight-main" aria-hidden="true">
+
+    <!-- PRECIO -->
+    <section id="precio" class="section">
+      <div class="container price-layout">
+        <h2 id="precio-title" class="section-title">Precio del curso</h2>
+        <article class="price-card">
+          <h3 class="visually-hidden">Información de precio</h3>
+          <p class="price-main">199&nbsp;€</p>
+          <p class="price-sub">IVA incluido</p>
+          <p class="price-note">
+            Descuento disponible para entidades sociales y administraciones
+            públicas que inscriban a varios perfiles.
+          </p>
+        </article>
+
+        <article class="help-card">
+          <h3 id="ayudas-title" class="help-title">Ayudas y becas</h3>
+          <ul class="help-list">
+            <li>Bonificación posible a través de formación programada.</li>
+            <li>Condiciones especiales para entidades sin ánimo de lucro.</li>
+            <li>
+              Becas parciales para personas en búsqueda de empleo
+              (plazas limitadas).
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Línea amarilla -->
+    <hr class="section-highlight-main" aria-hidden="true">
+
+    <!-- TESTIMONIOS -->
+    <section id="testimonios" class="section section-alt">
+      <div class="container">
+        <h2 id="testimonios-title" class="section-title">Testimonios</h2>
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <h3 class="visually-hidden">Testimonio 1</h3>
+            <p class="testimonial-text">
+              "Antes, generar un PDF accesible nos parecía muy complicado.
+              Ahora lo integramos en nuestro flujo normal de trabajo."
+            </p>
+            <p class="testimonial-author">Responsable de comunicación, administración pública</p>
+          </article>
+          <article class="testimonial-card">
+            <h3 class="visually-hidden">Testimonio 2</h3>
+            <p class="testimonial-text">
+              "Hemos aprendido pequeñas claves que marcan una gran diferencia
+              para las personas que usan lector de pantalla."
+            </p>
+            <p class="testimonial-author">Equipo de marketing, entidad social</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Línea amarilla -->
+    <hr class="section-highlight-main" aria-hidden="true">
+
+    <!-- PREGUNTAS FRECUENTES -->
+    <section id="preguntas" class="section">
+      <div class="container">
+        <h2 id="preguntas-title" class="section-title">Preguntas frecuentes</h2>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-question">
+              ¿Por qué son tan importantes los PDF accesibles?
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Porque muchas personas usan lectores de pantalla para acceder a
+                la información. Si el documento no está bien estructurado, el
+                lector de pantalla no puede leerlo en un orden lógico ni
+                explicar los contenidos visuales.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              ¿Solo con 4 horas podré hacerlo bien?
+            </summary>
+            <div class="faq-answer">
+              <p>
+                El objetivo es que salgas con una guía clara y ejemplos
+                prácticos. No lo sabrás todo, pero tendrás una base sólida para
+                crear documentos mucho más accesibles desde el primer día.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              ¿Necesito conocimientos técnicos previos?
+            </summary>
+            <div class="faq-answer">
+              <p>
+                No. Solo necesitas manejar un procesador de textos (como Word)
+                a nivel básico. El resto lo iremos viendo paso a paso durante el
+                curso.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Línea amarilla -->
+    <hr class="section-highlight-main" aria-hidden="true">
+
+    <!-- FORMULARIO ACCESIBLE -->
+    <section
+      id="formulario"
+      class="section section-form"
+      aria-labelledby="form-title"
+    >
+      <div class="container form-container">
+        <div class="form-intro-block">
+          <h2 id="form-title" class="section-title">
+            Formulario para pedir más información
+          </h2>
+          <p id="form-description" class="section-intro">
+            Rellena este formulario si quieres que te contactemos con más
+            detalles sobre fechas, modalidades y opciones de financiación del
+            curso.
+          </p>
+          <p id="form-required-hint" class="form-hint">
+            Los campos marcados con
+            <span aria-hidden="true" class="required-indicator">*</span>
+            son obligatorios.
+          </p>
+        </div>
+
+        <div
+          id="form-status"
+          class="form-status"
+          role="status"
+          aria-live="polite"
+        ></div>
+
+        <div
+          id="resumenErrores"
+          class="form-status form-status--error"
+          role="alert"
+          aria-live="assertive"
+          tabindex="-1"
+          style="display: none;"
+        ></div>
+
+        <form
+          id="info-form"
+          class="info-form"
+          novalidate
+          aria-describedby="form-description form-required-hint"
+        >
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nombre">
+                Nombre
+                <span aria-hidden="true" class="required-indicator">*</span>
+              </label>
+              <p id="nombre-hint" class="form-hint">
+                Escribe tu nombre de pila.
+              </p>
+              <input
+                id="nombre"
+                name="nombre"
+                type="text"
+                autocomplete="given-name"
+                required
+                aria-describedby="nombre-hint nombre-error">
+              <p id="nombre-error" class="error-message"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="apellidos">
+                Apellidos
+                <span aria-hidden="true" class="required-indicator">*</span>
+              </label>
+              <p id="apellidos-hint" class="form-hint">
+                Apellidos tal y como quieres que aparezcan en el certificado.
+              </p>
+              <input
+                id="apellidos"
+                name="apellidos"
+                type="text"
+                autocomplete="family-name"
+                required
+                aria-describedby="apellidos-hint apellidos-error">
+              <p id="apellidos-error" class="error-message"></p>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">
+                Correo electrónico
+                <span aria-hidden="true" class="required-indicator">*</span>
+              </label>
+              <p id="email-hint" class="form-hint">
+                Lo usaremos para enviarte la información del curso.
+              </p>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+                aria-describedby="email-hint email-error">
+              <p id="email-error" class="error-message"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="telefono">Teléfono (opcional)</label>
+              <p id="telefono-hint" class="form-hint">
+                Solo si prefieres que te llamemos o contactemos por WhatsApp.
+              </p>
+              <input
+                id="telefono"
+                name="telefono"
+                type="tel"
+                autocomplete="tel"
+                aria-describedby="telefono-hint telefono-error">
+              <p id="telefono-error" class="error-message"></p>
+            </div>
+          </div>
+
+          <fieldset class="form-fieldset">
+            <legend>
+              ¿Cómo prefieres que te contactemos?
+              <span aria-hidden="true" class="required-indicator">*</span>
+            </legend>
+            <p id="contacto-hint" class="form-hint">
+              Elige al menos una opción.
+            </p>
+            <div
+              class="choice-group"
+              aria-describedby="contacto-hint contacto-error"
+            >
+              <label class="choice">
+                <input
+                  type="checkbox"
+                  id="contacto-email"
+                  name="contacto"
+                  value="email">
+                <span>Por correo electrónico</span>
+              </label>
+              <label class="choice">
+                <input
+                  type="checkbox"
+                  id="contacto-telefono"
+                  name="contacto"
+                  value="telefono">
+                <span>Por teléfono</span>
+              </label>
+            </div>
+            <p id="contacto-error" class="error-message"></p>
+          </fieldset>
+
+          <div class="form-group">
+            <label for="pregunta">
+              ¿Qué te gustaría saber?
+              <span aria-hidden="true" class="required-indicator">*</span>
+            </label>
+            <p id="pregunta-hint" class="form-hint">
+              Cuéntanos brevemente qué necesitas: fechas, grupos, modalidad,
+              ayudas, etc.
+            </p>
+            <textarea
+              id="pregunta"
+              name="pregunta"
+              rows="5"
+              required
+              aria-describedby="pregunta-hint pregunta-error"
+            ></textarea>
+            <p id="pregunta-error" class="error-message"></p>
+          </div>
+
+          <div class="form-group">
+            <label class="choice">
+              <input
+                type="checkbox"
+                id="privacidad"
+                name="privacidad"
+                aria-describedby="privacidad-hint privacidad-error">
+              <span>
+                He leído y acepto la política de protección de datos
+                <span aria-hidden="true" class="required-indicator">*</span>
+              </span>
+            </label>
+            <p id="privacidad-hint" class="form-hint">
+              Usaremos tus datos solo para responder a tu consulta sobre este
+              curso.
+            </p>
+            <p id="privacidad-error" class="error-message"></p>
+          </div>
+
+          <button type="submit" class="button button-primary">
+            Enviar formulario
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Línea amarilla -->
+    <hr class="section-highlight-main" aria-hidden="true">
+
+    <!-- PROYECTO A11Y REVOLUTION -->
+    <section
+      id="proyecto-a11y"
+      class="section section-alt"
+    >
+      <div class="container">
+        <h2 id="proyecto-a11y-title" class="section-title">
+          Proyecto a11y Revolution
+        </h2>
+        <p class="section-intro">
+          a11y Revolution impulsa formación y acompañamiento para que la
+          accesibilidad sea parte natural de cómo se diseñan y comunican
+          productos, servicios y contenidos digitales.
+        </p>
+        <p>
+          Este curso forma parte de una línea de acciones centradas en
+          documentación accesible: informes, guías, folletos y otros materiales
+          que suelen circular en PDF y que, bien diseñados, pueden ser
+          plenamente utilizables por personas que emplean tecnologías de
+          apoyo como lectores de pantalla.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" aria-label="Pie de página">
+    <div class="container footer-inner">
+      <p class="footer-text">
+        ® 2025 a11y Revolution - 
+        <a href="https://a11yrevolution.com" target="_blank" rel="noopener noreferrer">Web de a11y Revolution</a>
+      </p>
+      <ul class="footer-list">
+        <li><span class="sr-only">Dirección: </span>Calle Las Eras, 2 - 35012 Las Palmas de Gran Canaria - España</li>
+        <li>Teléfono: <a href="tel:+34928292929">+34 928 29 29 29</a></li>
+        <li>Email: <a href="mailto:info@a11yrevolution.com">info@a11yrevolution.com</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

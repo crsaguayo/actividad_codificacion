@@ -1,0 +1,33 @@
+name: Axe Accessibility Linter - WCAG 2.1 & 2.2
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main, develop ]
+
+jobs:
+  axe-linter:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      
+      - name: Run Axe Accessibility Linter - WCAG 2.1 AA
+        uses: dequelabs/axe-github-action@master
+        with:
+          threshold: 2
+          tags: 'wcag21aa'
+          
+      - name: Run Axe Accessibility Linter - WCAG 2.2 AA
+        uses: dequelabs/axe-github-action@master
+        with:
+          threshold: 2
+          tags: 'wcag22aa'
+          
+      - name: Upload Accessibility Results
+        if: always()
+        uses: actions/upload-artifact@v3
+        with:
+          name: axe-accessibility-results
+          path: results/
+          retention-days: 30
+             
